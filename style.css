@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: #ffc0cb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background: #ffd6e7;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 0 20px #ff99bb;
+}
+
+h1 {
+    color: #ff4d88;
+}
+
+button {
+    margin: 10px;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.no {
+    background-color: red;
+    color: white;
+}
+
+.yes {
+    background-color: green;
+    color: white;
+}
